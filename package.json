@@ -76,7 +76,7 @@
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^9.0.7"
+      "minimatch": "^11.0.8"
     },
     "google-pubsub-emulator": {
       "@google-cloud/pubsub": "$@google-cloud/pubsub"
