@@ -42,7 +42,7 @@ jobs:
     steps:
     - uses: actions/checkout@v6
     - name: Use Node.js ${{ matrix.version.node }}
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: ${{ matrix.version.node }}
         cache: 'npm'
@@ -104,7 +104,7 @@ jobs:
         # No git credentials during npm ci and the build: the bot token is only set for the semantic-release push
         persist-credentials: false
     - name: Use Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: '26.x'
         cache: 'npm'
