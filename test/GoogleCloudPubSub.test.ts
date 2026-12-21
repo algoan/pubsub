@@ -370,7 +370,7 @@ test('GPS007 - should add separator to topic name', async (t: ExecutionContext):
 
 test('GPS008 - should create subscription with a different name', async (t: ExecutionContext): Promise<void> => {
   const topicName: string = generateRandomTopicName();
-  const customSubscriptionName: string = 'custom_name';
+  const customSubscriptionName: string = generateRandomTopicName();
   const pubsub: GCPubSub = PubSubFactory.create({
     transport: Transport.GOOGLE_PUBSUB,
     options: {
@@ -400,7 +400,8 @@ test('GPS008 - should create subscription with a different name', async (t: Exec
 
 test('GPS009 - should not create a subscription or a topic', async (t: ExecutionContext): Promise<void> => {
   const topicName: string = generateRandomTopicName();
-  const customSubscriptionName: string = 'custom_name';
+  // Random: GPS008 and GPS009 run concurrently on the same emulator, a shared name makes GPS009 see GPS008's subscription
+  const customSubscriptionName: string = generateRandomTopicName();
   const pubsub: GCPubSub = PubSubFactory.create({
     transport: Transport.GOOGLE_PUBSUB,
     options: {
