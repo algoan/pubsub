@@ -14,7 +14,7 @@ If you want to add missing APIs, or correct an issue, you will have to follow th
 
 ## Code Style
 
-This project uses [oxlint](https://oxc.rs/docs/guide/usage/linter) with [`@algoan/oxlint-config`](https://github.com/algoan/oxlint-config) to analyze the TypeScript code, and [oxfmt](https://oxc.rs/docs/guide/usage/formatter) to format it: run `npm run format`. Commit are linted too thanks to [commitlint](https://github.com/conventional-changelog/commitlint) and the [conventional commit format](https://conventionalcommits.org/).
+This project uses [oxlint](https://oxc.rs/docs/guide/usage/linter) with [`@algoan/oxlint-config`](https://github.com/algoan/oxlint-config) to analyze the TypeScript code, and [oxfmt](https://oxc.rs/docs/guide/usage/formatter) to format it: run `npm run format`. Commits are linted too thanks to [commitlint](https://github.com/conventional-changelog/commitlint) and the [conventional commit format](https://conventionalcommits.org/).
 
 ## Dependency updates
 
