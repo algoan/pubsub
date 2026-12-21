@@ -1,4 +1,5 @@
 import { Message } from '@google-cloud/pubsub';
+
 import { ErrorPayload } from './GoogleCloudPubSub';
 
 /**
@@ -39,7 +40,7 @@ export interface EmittedMessage<T> {
 export interface Metadata {
   namespace?: string;
   environment?: string;
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  // oxlint-disable-next-line typescript/no-explicit-any
   [key: string]: any;
 }
 

@@ -1,7 +1,7 @@
 import { GetTopicOptions, Subscription, Topic, PubSub as GPubSub } from '@google-cloud/pubsub';
 
-import { GCSubscriptionOptions } from './lib';
 import { isAlreadyExistsError } from './grpc-errors';
+import { GCSubscriptionOptions } from './lib';
 
 /**
  * Creates a topic or retrieves it if it already exists.

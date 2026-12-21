@@ -10,16 +10,16 @@ name: Renovate automerge
 on:
   workflow_run:
     # Renovate triage also starts it with workflow_dispatch once a PR is in the automerge tier.
-    workflows: ["Algoan PubSub Test and Publish Workflow"]
+    workflows: ['Algoan PubSub Test and Publish Workflow']
     types: [completed]
   workflow_dispatch:
     inputs:
       pr_number:
-        description: "Renovate PR to merge"
+        description: 'Renovate PR to merge'
         required: true
         type: string
       attempt:
-        description: "New runs already started because checks were still running"
+        description: 'New runs already started because checks were still running'
         required: false
         type: number
         default: 0
@@ -119,7 +119,7 @@ jobs:
           required_checks: "${{ vars.AUTOMERGE_REQUIRED_CHECKS || 'Tests,Socket Security: Pull Request Alerts' }}"
           # A merge commit, like the other PRs here: semantic-release reads the commits of master.
           merge_method: merge
-          hotfix_enabled: "false"
+          hotfix_enabled: 'false'
           cvss_hotfix_threshold: ${{ vars.CVSS_HOTFIX_THRESHOLD || '9.0' }}
           cvss_automerge_threshold: ${{ vars.CVSS_AUTOMERGE_THRESHOLD || '4.0' }}
           ecosystems: npm

@@ -1,45 +1,39 @@
 {
-    "compilerOptions": {
-      "target": "es2017",
-      "module": "commonjs",
-      "lib": ["es2015", "es6", "es7"],
-      "allowJs": false,
-      "checkJs": false,
-      "declaration": true,
-      "outDir": "dist",
-      "removeComments": true,
-      "noEmit": false,
-      "importHelpers": false,
-      "isolatedModules": false,
-  
-      "strict": true,
-      "noImplicitAny": true,
-      "strictNullChecks": true,
-      "noImplicitThis": true,
-      "alwaysStrict": true,
-  
-      "noUnusedLocals": true,
-      "noUnusedParameters": true,
-      "noImplicitReturns": true,
-      "noFallthroughCasesInSwitch": true,
-  
-      "skipLibCheck": true,
-  
-      "moduleResolution": "node",
-      "esModuleInterop": true,
-      "allowSyntheticDefaultImports": true,
-  
-      "inlineSourceMap": false,
-  
-      "experimentalDecorators": true,
-      "emitDecoratorMetadata": true
-    },
-    "include": [
-      "./src/**/*",
-      "./test/**/*"
-    ],
-    "exclude": [
-      "node_modules"
-    ]
-  }
-  
+  "compilerOptions": {
+    "target": "es2017",
+    "module": "node20",
+    "lib": ["es2015", "es6", "es7"],
+    "allowJs": false,
+    "checkJs": false,
+    "declaration": true,
+    "outDir": "dist",
+    "removeComments": true,
+    "noEmit": false,
+    "importHelpers": false,
+    "isolatedModules": false,
+
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+
+    "skipLibCheck": true,
+
+    "moduleResolution": "node16",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    "inlineSourceMap": false,
+
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true
+  },
+  "include": ["./src/**/*", "./test/**/*"],
+  "exclude": ["node_modules"]
+}

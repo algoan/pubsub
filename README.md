@@ -34,32 +34,31 @@ npm test
 
 It will launch a Google PubSub emulator thanks to the [google-pubsub-emulator](https://github.com/ert78gb/google-pubsub-emulator) library.
 
-
 #### Example
 
 To create a PubSub instance using Google Cloud:
 
 ```typescript
-import { EmittedMessage, GCPubSub, PubSubFactory, Transport } from '@algoan/pubsub'
+import { EmittedMessage, GCPubSub, PubSubFactory, Transport } from '@algoan/pubsub';
 
 const pubsub: GCPubSub = PubSubFactory.create({
   transport: Transport.GOOGLE_PUBSUB,
   options: {
     projectId: 'test',
     // And all other Google PubSub properties
-  }
+  },
 });
 const topicName: string = 'some_topic';
 
 await pubsub.listen(topicName, {
   autoAck: true,
-  onMessage: (data: EmittedMessage<{foo: string}>) => {
+  onMessage: (data: EmittedMessage<{ foo: string }>) => {
     console.log(data.parsedData); // { foo: 'bar', time: {Date.now}, _eventName: 'some_topic' }
     // do whatever you want. The message has already been acknowledged
   },
   onError: (error: Error) => {
     // Handle error as you wish
-  }
+  },
 });
 
 await pubsub.emit(topicName, { foo: 'bar' });
@@ -81,9 +80,9 @@ The only static method from the `PubSubFactory` class. It initiates a new PubSub
   - `debug`: Display logs if it is set to true. It uses a [pino logger](https://getpino.io/#/) and [pino-pretty](https://github.com/pinojs/pino-pretty) if `NODE_ENV` is not equal to `production`.
   - `pinoOptions`: If `debug` is set to true, set the [pino logger options](https://getpino.io/#/docs/api?id=options). Default to `level: debug` and `prettyPrint: true` if `NODE_ENV` is not equal to `production`.
   - `topicsPrefix`: Add a prefix to all created topics. Example: `topicsPrefix: 'my-topic'`, all topics will begin with `my-topic+{your topic name}`.
-  - `topicsSeparator`: Customize separator between topicsPrefix and topic name. Example: `topicsSeparator: '-'`, all topics will be  `{topic prefix}-{your topic name} (default to '+')`.
+  - `topicsSeparator`: Customize separator between topicsPrefix and topic name. Example: `topicsSeparator: '-'`, all topics will be `{topic prefix}-{your topic name} (default to '+')`.
   - `subscriptionsPrefix`: Add a prefix to all created subscriptions. Example: `subscriptionsPrefix: 'my-sub'`, all subscriptions will begin with `my-sub%{your topic name}`.
-  - `subscriptionsSeparator`: Customize separator between subscriptionsPrefix and topic name. Example: `subscriptionsSeparator: '-'`, all subscriptions will be  `{subscription prefix}-{your topic name} (default to '%')`.
+  - `subscriptionsSeparator`: Customize separator between subscriptionsPrefix and topic name. Example: `subscriptionsSeparator: '-'`, all subscriptions will be `{subscription prefix}-{your topic name} (default to '%')`.
   - `namespace`: Add a namespace property to [Message attributes](https://googleapis.dev/nodejs/pubsub/latest/google.pubsub.v1.html#.PubsubMessage) when publishing on a topic.
   - `environment`: Add a environment property to [Message attributes](https://googleapis.dev/nodejs/pubsub/latest/google.pubsub.v1.html#.PubsubMessage) when publishing on a topic.
 
@@ -183,7 +182,7 @@ const pubsub: GCPubSub = PubSubFactory.create({
   },
 });
 
-await pubsub.listen('my-orders-sub');   // routes to "my-dead-letter"
+await pubsub.listen('my-orders-sub'); // routes to "my-dead-letter"
 await pubsub.listen('my-payments-sub'); // routes to "my-dead-letter"
 ```
 

@@ -16,13 +16,13 @@ Run a google Pub/Sub emulator using gcloud CLI. You must ensure that `beta` and 
 gcloud components install pubsub-emulator
 gcloud components install beta
 gcloud components update
-````
+```
 
 You can also run the emulator using Docker:
 
 ```shell
 docker pull google/cloud-sdk:emulators
-docker run --rm -p 8085:8085 google/cloud-sdk:emulators /bin/bash -c "gcloud beta emulators pubsub start --project=test --host-port='0.0.0.0:8085'"  
+docker run --rm -p 8085:8085 google/cloud-sdk:emulators /bin/bash -c "gcloud beta emulators pubsub start --project=test --host-port='0.0.0.0:8085'"
 ```
 
 Then, run:
