@@ -64,6 +64,13 @@
   "engines": {
     "node": "^22.13.0 || >=24"
   },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^22.18.0 || >=24",
+      "onFail": "error"
+    }
+  },
   "ava": {
     "files": [
       "test/**/*.test.ts"
