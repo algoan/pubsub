@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     "target": "es2017",
-    "module": "commonjs",
+    "module": "node20",
     "lib": ["es2015", "es6", "es7"],
     "allowJs": false,
     "checkJs": false,
@@ -25,7 +25,7 @@
 
     "skipLibCheck": true,
 
-    "moduleResolution": "node",
+    "moduleResolution": "node16",
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
 

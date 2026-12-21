@@ -1,6 +1,5 @@
-/* eslint-disable max-lines */
-/* eslint-disable prefer-arrow/prefer-arrow-functions */
-/* eslint-disable no-void */
+/* oxlint-disable max-lines */
+/* oxlint-disable no-void */
 import * as path from 'path';
 
 import { Subscription } from '@google-cloud/pubsub';
