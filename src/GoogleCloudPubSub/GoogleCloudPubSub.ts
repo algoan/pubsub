@@ -13,7 +13,6 @@ import { pino, Logger } from 'pino';
 import { EmitOptions, ListenOptions } from '..';
 import { ExtendedMessage } from './ExtendedMessage';
 import { grantIamRole } from './iam-bindings';
-import { createSubscriptionOrGet, createTopicOrGet } from './resource-upsert';
 import {
   DeadLetterOptions,
   GCListenOptions,
@@ -23,6 +22,7 @@ import {
   SubscriptionMap,
   TopicMap,
 } from './lib';
+import { createSubscriptionOrGet, createTopicOrGet } from './resource-upsert';
 
 const defaultMaxDeliveryAttempts = 5;
 

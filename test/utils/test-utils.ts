@@ -1,4 +1,5 @@
 import { setTimeout } from 'timers/promises';
+
 import { ExecutionContext } from 'ava';
 
 import { EmitOptions, EmittedMessage, GCListenOptions, GCPubSub, isPayloadError } from '../../src';

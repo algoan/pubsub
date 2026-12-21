@@ -1,4 +1,5 @@
 import { Message } from '@google-cloud/pubsub';
+
 import { ErrorPayload } from './GoogleCloudPubSub';
 
 /**

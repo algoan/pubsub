@@ -9,8 +9,9 @@
     "compile": "tsc -p .",
     "prepare": "husky install",
     "commit": "git-cz",
-    "pretest": "npm run compile && npm run lint",
-    "prettier": "prettier --write '{src,test,examples}/**/*.{js,ts}'",
+    "pretest": "npm run compile && npm run lint && npm run format:check",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "lint": "eslint src",
     "test": "ava --color --verbose",
     "cover": "nyc --reporter=html --reporter=lcov npm test",
@@ -47,7 +48,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
     "nyc": "^18.0.0",
-    "prettier": "^3.10.1",
+    "oxfmt": "^0.83.0",
     "rimraf": "^6.1.4",
     "semantic-release": "^26.0.0",
     "sinon": "^22.1.0",
@@ -106,8 +107,8 @@
     }
   },
   "lint-staged": {
-    "{src,test}/**/*.ts": [
-      "prettier --list-different \"{src,test}/**/*.ts\""
+    "*": [
+      "oxfmt --no-error-on-unmatched-pattern"
     ]
   },
   "nyc": {

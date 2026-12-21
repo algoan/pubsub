@@ -2,16 +2,16 @@
 /* eslint-disable prefer-arrow/prefer-arrow-functions */
 /* eslint-disable no-void */
 import * as path from 'path';
+
+import { Subscription } from '@google-cloud/pubsub';
+import { IAM } from '@google-cloud/pubsub/build/src/iam';
 import test, { ExecutionContext, registerCompletionHandler } from 'ava';
 import * as sinon from 'sinon';
-import { IAM } from '@google-cloud/pubsub/build/src/iam';
-import { Subscription } from '@google-cloud/pubsub';
 
 import { GCPubSub, PubSubFactory, Transport } from '../src';
 import { ExtendedMessage } from '../src/GoogleCloudPubSub';
-
-import { generateRandomTopicName } from './utils/tools';
 import { TestUtils } from './utils/test-utils';
+import { generateRandomTopicName } from './utils/tools';
 
 const Emulator = require('google-pubsub-emulator');
 

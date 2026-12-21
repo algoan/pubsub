@@ -47,7 +47,7 @@ jobs:
         id: triage
         uses: algoan/renovate-security-actions/renovate-triage@cd8237c464811b26d5f344c7de2f01d77d42da9a # v1.1.0
         with:
-          hotfix_enabled: "false"
+          hotfix_enabled: 'false'
           cvss_hotfix_threshold: ${{ vars.CVSS_HOTFIX_THRESHOLD || '9.0' }}
           cvss_automerge_threshold: ${{ vars.CVSS_AUTOMERGE_THRESHOLD || '4.0' }}
           # npm: the root package-lock.json (examples/google-pubsub is ignored by Renovate).
